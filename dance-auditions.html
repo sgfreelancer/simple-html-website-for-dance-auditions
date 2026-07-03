@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dance Auditions</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#ff4d6d,#ff8a00);
+    color:#fff;
+    padding:60px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff8a00;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section{
+    margin-bottom:50px;
+}
+
+.section h2{
+    color:#ff4d6d;
+    margin-bottom:15px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    flex:1;
+    min-width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#ff8a00;
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+input, select, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#e63956;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:34px;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Dance Auditions 2026</h1>
+    <p>Show Your Talent. Impress the Judges. Shine on Stage.</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#categories">Categories</a>
+    <a href="#rules">Rules</a>
+    <a href="#register">Register</a>
+</nav>
+
+<div class="container">
+
+<section class="section" id="about">
+<h2>About the Auditions</h2>
+<p>
+Join dancers from across the country in our exciting Dance Auditions 2026.
+Whether you're a solo performer, part of a crew, or a freestyle dancer,
+this is your opportunity to perform before professional judges and win
+amazing prizes and performance opportunities.
+</p>
+</section>
+
+<section class="section" id="categories">
+<h2>Dance Categories</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Solo Dance</h3>
+<p>Perform any dance style individually with confidence and creativity.</p>
+</div>
+
+<div class="card">
+<h3>Duet Dance</h3>
+<p>Show synchronization and chemistry with your dance partner.</p>
+</div>
+
+<div class="card">
+<h3>Group Dance</h3>
+<p>Teams of up to 12 dancers are welcome in all dance genres.</p>
+</div>
+
+<div class="card">
+<h3>Freestyle</h3>
+<p>Express yourself through your own unique choreography and style.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="rules">
+
+<h2>Audition Guidelines</h2>
+
+<ul>
+<li>Participants must register online.</li>
+<li>Performance duration: 2–5 minutes.</li>
+<li>Bring your music on a USB drive.</li>
+<li>All dance styles are welcome.</li>
+<li>Participants must arrive 45 minutes before their audition.</li>
+<li>Judges' decisions are final.</li>
+</ul>
+
+</section>
+
+<section class="section" id="register">
+
+<h2>Registration Form</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<select required>
+<option>Select Dance Category</option>
+<option>Solo Dance</option>
+<option>Duet Dance</option>
+<option>Group Dance</option>
+<option>Freestyle</option>
+</select>
+
+<textarea rows="5" placeholder="Tell us about your dance experience"></textarea>
+
+<button type="submit">Register Now</button>
+
+</form>
+
+</section>
+
+</div>
+
+<footer>
+<p>&copy; 2026 Dance Auditions. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
